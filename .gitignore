@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+bin/
+obj/
+.env
+.DS_Store
+hook-dispatch
+.idea/
